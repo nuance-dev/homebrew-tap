@@ -1,0 +1,31 @@
+{
+    "version": "0.1.0",
+    "description": "See and manage every AI agent you run, in one living world",
+    "homepage": "https://github.com/nuance-dev/wilds",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": [
+                "https://github.com/nuance-dev/wilds/releases/download/v0.1.0/wilds-windows-x64.zip#/wilds-windows-x64.zip_",
+                "https://raw.githubusercontent.com/nuance-dev/wilds/v0.1.0/install.ps1"
+            ],
+            "hash": [
+                "8d8a39f2e79044922150ddd492ea7851a45b9142bcbb6c419c668cf8df9b33e3",
+                "167854965ac60a8afe72580e0dc7ef73c30bfc62065204105f06b7dadb097766"
+            ]
+        }
+    },
+    "installer": {
+        "script": [
+            "Rename-Item \"$dir\\wilds-windows-x64.zip_\" 'wilds-windows-x64.zip'",
+            "Set-Content \"$dir\\wilds-windows-x64.zip.sha256\" \"$((Get-FileHash \"$dir\\wilds-windows-x64.zip\").Hash.ToLower())  wilds-windows-x64.zip\"",
+            "$env:WILDS_FROM = $dir; $env:WILDS_NO_OPEN = 1",
+            "try { & \"$dir\\install.ps1\" } finally { Remove-Item Env:WILDS_FROM, Env:WILDS_NO_OPEN }",
+            "Set-Content \"$dir\\wilds.cmd\" '@\"%USERPROFILE%\\.wilds\\bin\\wilds.cmd\" %*'"
+        ]
+    },
+    "uninstaller": {
+        "script": "if ($cmd -eq 'uninstall') { & \"$HOME\\.wilds\\bin\\wilds.cmd\" uninstall }"
+    },
+    "bin": "wilds.cmd"
+}
