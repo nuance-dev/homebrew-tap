@@ -1,16 +1,16 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "See and manage every AI agent you run, in one living world",
     "homepage": "https://github.com/nuance-dev/wilds",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/nuance-dev/wilds/releases/download/v0.1.0/wilds-windows-x64.zip#/wilds-windows-x64.zip_",
-                "https://raw.githubusercontent.com/nuance-dev/wilds/v0.1.0/install.ps1"
+                "https://github.com/nuance-dev/wilds/releases/download/v0.1.1/wilds-windows-x64.zip#/wilds-windows-x64.zip_",
+                "https://raw.githubusercontent.com/nuance-dev/wilds/v0.1.1/install.ps1"
             ],
             "hash": [
-                "8d8a39f2e79044922150ddd492ea7851a45b9142bcbb6c419c668cf8df9b33e3",
+                "66b947e125df6b896f870afb88a6ee5abee3dcee092a0ace6a77673cecb0ee58",
                 "167854965ac60a8afe72580e0dc7ef73c30bfc62065204105f06b7dadb097766"
             ]
         }
