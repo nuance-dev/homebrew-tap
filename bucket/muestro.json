@@ -1,0 +1,23 @@
+{
+    "version": "1.1.0",
+    "description": "Opens any file: a viewer for thousands of file types",
+    "homepage": "https://github.com/nuance-dev/muestro",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nuance-dev/muestro/releases/download/v1.1.0/Muestro-windows-portable.exe#/Muestro.exe",
+            "hash": "d8c8b4ba05b7ef4d7e792fbad3a77ce93efb74af126584e723e861b1d6bbbd93"
+        },
+        "arm64": {
+            "url": "https://github.com/nuance-dev/muestro/releases/download/v1.1.0/Muestro-windows-arm64-portable.exe#/Muestro.exe",
+            "hash": "e577ee6062ffb409e025ea69b6f11db2605b09418c0fa4f5ad8284085f945471"
+        }
+    },
+    "bin": "Muestro.exe",
+    "shortcuts": [
+        [
+            "Muestro.exe",
+            "Muestro"
+        ]
+    ]
+}
