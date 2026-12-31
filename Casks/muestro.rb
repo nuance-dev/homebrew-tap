@@ -1,6 +1,6 @@
 cask "muestro" do
-  version "1.4.1"
-  sha256 "4763055ea36ddec479e6dadcc70e5d07b4a0a0763d9aa31be67483a81f9d7f14"
+  version "1.4.2"
+  sha256 "c77dc7a2a0771f240dceb5196bde765f508fffdb6c4a9cdacf268ff7d9ec5e03"
 
   url "https://github.com/nuance-dev/muestro/releases/download/v#{version}/Muestro-mac.dmg"
   name "Muestro"
