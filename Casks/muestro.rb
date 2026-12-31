@@ -1,6 +1,6 @@
 cask "muestro" do
-  version "1.1.0"
-  sha256 "5a4ec6b784444a4ea3481199f4c01009f28d01810b66dce477dc7853f73a0f1c"
+  version "1.4.1"
+  sha256 "4763055ea36ddec479e6dadcc70e5d07b4a0a0763d9aa31be67483a81f9d7f14"
 
   url "https://github.com/nuance-dev/muestro/releases/download/v#{version}/Muestro-mac.dmg"
   name "Muestro"
@@ -12,6 +12,7 @@ cask "muestro" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Muestro.app"
