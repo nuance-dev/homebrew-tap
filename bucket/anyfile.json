@@ -1,0 +1,23 @@
+{
+    "version": "1.0.3",
+    "description": "Opens any file: a viewer for thousands of file types",
+    "homepage": "https://github.com/nuance-dev/anyfile",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/nuance-dev/anyfile/releases/download/v1.0.3/Anyfile-windows-portable.exe#/Anyfile.exe",
+            "hash": "ed4118b1e89df20272e8996cac0f3d0a9706723318eaf6a92971776a1ce7e5f4"
+        },
+        "arm64": {
+            "url": "https://github.com/nuance-dev/anyfile/releases/download/v1.0.3/Anyfile-windows-arm64-portable.exe#/Anyfile.exe",
+            "hash": "dcea0302353d694c473b71f92f58a4f7188f6ecb7fd1acb4bfbc3efd62e9d8cc"
+        }
+    },
+    "bin": "Anyfile.exe",
+    "shortcuts": [
+        [
+            "Anyfile.exe",
+            "Anyfile"
+        ]
+    ]
+}
